@@ -662,9 +662,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@hookform/resolvers@npm:^7.0.12":
-  version: 7.0.13
-  resolution: "@hookform/resolvers@npm:7.0.13"
+"@hookform/resolvers@npm:^7.0.13":
+  version: 7.0.14
+  resolution: "@hookform/resolvers@npm:7.0.14"
   dependencies:
     "@standard-schema/utils": "npm:^0.3.0"
   peerDependencies:
@@ -739,7 +739,7 @@ __metadata:
       optional: true
     zod:
       optional: true
-  checksum: 10/f4b1194b355b2ea81ee6579c30e201990604887a7c7ec6697f9e2900a609514fa9f4a1ba03f1adc822ad03cbb6ce8d11a4046bba1698f882ae7853a1c70eac51
+  checksum: 10/783b1f4e4d90da723e49e07181c70501918463d7ebc9fff2987a15432fa2ca94bacf77a258d3523b6258503f5612f43fe653c9028090502d2093d0ddbb18b81d
   languageName: node
   linkType: hard
 
@@ -3813,7 +3813,7 @@ __metadata:
     "@commitlint/cli": "npm:21.3.0"
     "@commitlint/config-conventional": "npm:21.3.0"
     "@discordjs/core": "npm:^2.7.0"
-    "@hookform/resolvers": "npm:^7.0.12"
+    "@hookform/resolvers": "npm:^7.0.13"
     "@radix-ui/react-label": "npm:^2.1.20"
     "@radix-ui/react-select": "npm:^2.4.4"
     "@radix-ui/react-separator": "npm:^1.2.3"
