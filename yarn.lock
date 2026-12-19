@@ -662,7 +662,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@hookform/resolvers@npm:^7.0.20":
+"@hookform/resolvers@npm:^7.0.21":
   version: 7.0.22
   resolution: "@hookform/resolvers@npm:7.0.22"
   dependencies:
@@ -3813,7 +3813,7 @@ __metadata:
     "@commitlint/cli": "npm:21.3.0"
     "@commitlint/config-conventional": "npm:21.3.0"
     "@discordjs/core": "npm:^2.7.0"
-    "@hookform/resolvers": "npm:^7.0.20"
+    "@hookform/resolvers": "npm:^7.0.21"
     "@radix-ui/react-label": "npm:^2.1.20"
     "@radix-ui/react-select": "npm:^2.4.4"
     "@radix-ui/react-separator": "npm:^1.2.3"
@@ -3830,7 +3830,7 @@ __metadata:
     eslint: "npm:9.39.5"
     eslint-config-next: "npm:16.5.2"
     eslint-config-prettier: "npm:10.2.0"
-    lucide-react: "npm:^1.92.0"
+    lucide-react: "npm:^1.93.0"
     nanoid: "npm:^6.0.2"
     next: "npm:^16.5.2"
     next-themes: "npm:^0.4.6"
@@ -5783,7 +5783,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lucide-react@npm:^1.92.0":
+"lucide-react@npm:^1.93.0":
   version: 1.94.0
   resolution: "lucide-react@npm:1.94.0"
   peerDependencies:
