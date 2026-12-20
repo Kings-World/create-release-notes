@@ -662,7 +662,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@hookform/resolvers@npm:^7.0.21":
+"@hookform/resolvers@npm:^7.0.22":
   version: 7.0.22
   resolution: "@hookform/resolvers@npm:7.0.22"
   dependencies:
@@ -3870,7 +3870,7 @@ __metadata:
     "@commitlint/cli": "npm:21.3.0"
     "@commitlint/config-conventional": "npm:21.3.0"
     "@discordjs/core": "npm:^2.7.0"
-    "@hookform/resolvers": "npm:^7.0.21"
+    "@hookform/resolvers": "npm:^7.0.22"
     "@radix-ui/react-label": "npm:^2.1.20"
     "@radix-ui/react-select": "npm:^2.5.0"
     "@radix-ui/react-separator": "npm:^1.2.3"
