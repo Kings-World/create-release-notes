@@ -3831,7 +3831,7 @@ __metadata:
     eslint: "npm:9.39.5"
     eslint-config-next: "npm:16.5.3"
     eslint-config-prettier: "npm:10.2.0"
-    lucide-react: "npm:^1.95.0"
+    lucide-react: "npm:^1.96.0"
     nanoid: "npm:^6.0.2"
     next: "npm:^16.5.3"
     next-themes: "npm:^0.4.6"
@@ -5784,7 +5784,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lucide-react@npm:^1.95.0":
+"lucide-react@npm:^1.96.0":
   version: 1.96.0
   resolution: "lucide-react@npm:1.96.0"
   peerDependencies:
