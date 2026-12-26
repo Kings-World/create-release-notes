@@ -662,9 +662,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@hookform/resolvers@npm:^7.0.22":
-  version: 7.0.22
-  resolution: "@hookform/resolvers@npm:7.0.22"
+"@hookform/resolvers@npm:^7.0.26":
+  version: 7.0.29
+  resolution: "@hookform/resolvers@npm:7.0.29"
   dependencies:
     "@standard-schema/utils": "npm:^0.3.0"
   peerDependencies:
@@ -674,7 +674,7 @@ __metadata:
     ajv-errors: ^3.0.0
     ajv-formats: ^2.1.1 || ^3.0.0
     arktype: ^2.0.0 || ^3.0.0
-    ata-validator: ^1.23.0
+    ata-validator: ^1.23.0 || ^2.0.0-0
     class-transformer: ">=0.4.0"
     class-validator: ">=0.12.0"
     computed-types: ^1.0.0
@@ -739,7 +739,7 @@ __metadata:
       optional: true
     zod:
       optional: true
-  checksum: 10/98a1a96b598415da54ecb530b2c3246514ff6ee3a56d47e8273692b7fd3f43055207729b186f090509c6c1d63bee41b68f5fd811b157d7ef4643c5f9b6dea0a7
+  checksum: 10/163e9a54824751bb3d082fb440ecf818cd8bc8a837b5656b36230209a2d904cde94d70bfd90e01807a179c1d2643e1e568ecc30b6565d806611d359b1dac7d3d
   languageName: node
   linkType: hard
 
@@ -2011,11 +2011,11 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@radix-ui/react-label@npm:^2.1.20":
-  version: 2.1.20
-  resolution: "@radix-ui/react-label@npm:2.1.20"
+"@radix-ui/react-label@npm:^2.1.21":
+  version: 2.1.21
+  resolution: "@radix-ui/react-label@npm:2.1.21"
   dependencies:
-    "@radix-ui/react-primitive": "npm:2.2.3"
+    "@radix-ui/react-primitive": "npm:2.2.4"
   peerDependencies:
     "@types/react": "*"
     "@types/react-dom": "*"
@@ -2026,7 +2026,7 @@ __metadata:
       optional: true
     "@types/react-dom":
       optional: true
-  checksum: 10/a5bb60892c48aa5f15932e4336fee85e0672775c420adf0e97c0ed350143212c15bf27c360f25ef990900a5a6d80349c103dd4c095ada712ca33557922cd67b4
+  checksum: 10/38296ee4b8514a87ad198566e52e07ad3ad4208767fa349c3390efadec46c01eed6946f010a994ff0e89bbbf1ee11e813d1ce139687efeefbb289f4880c9ca46
   languageName: node
   linkType: hard
 
@@ -2097,25 +2097,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@radix-ui/react-primitive@npm:2.2.3":
-  version: 2.2.3
-  resolution: "@radix-ui/react-primitive@npm:2.2.3"
-  dependencies:
-    "@radix-ui/react-slot": "npm:1.5.3"
-  peerDependencies:
-    "@types/react": "*"
-    "@types/react-dom": "*"
-    react: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
-    react-dom: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-    "@types/react-dom":
-      optional: true
-  checksum: 10/f0b0b5d13a808fae4f203b63d7f73695bf44dcb6ee827fba76e90d8b87f696d1a05a46da21f090a5de6313a069326e70682e5b1d1495d641186934f65d0c7c2b
-  languageName: node
-  linkType: hard
-
 "@radix-ui/react-primitive@npm:2.2.4":
   version: 2.2.4
   resolution: "@radix-ui/react-primitive@npm:2.2.4"
@@ -2135,7 +2116,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@radix-ui/react-select@npm:^2.5.0":
+"@radix-ui/react-select@npm:^2.5.1":
   version: 2.5.1
   resolution: "@radix-ui/react-select@npm:2.5.1"
   dependencies:
@@ -2172,11 +2153,11 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@radix-ui/react-separator@npm:^1.2.3":
-  version: 1.2.3
-  resolution: "@radix-ui/react-separator@npm:1.2.3"
+"@radix-ui/react-separator@npm:^1.2.4":
+  version: 1.2.4
+  resolution: "@radix-ui/react-separator@npm:1.2.4"
   dependencies:
-    "@radix-ui/react-primitive": "npm:2.2.3"
+    "@radix-ui/react-primitive": "npm:2.2.4"
   peerDependencies:
     "@types/react": "*"
     "@types/react-dom": "*"
@@ -2187,27 +2168,11 @@ __metadata:
       optional: true
     "@types/react-dom":
       optional: true
-  checksum: 10/4581750230630c11f333842a0c0fe551722ac2543d2b2ac14f335af9cf757b9ac5dd7919d441d54fba5bc5ad5595f634d0c0a5e90f8f159633ab30261c2b51de
+  checksum: 10/9174c0e74b355587774e4001f5cff0b6241b36391c9311f74c167f2859e28050dcbbebb6d14fe49ff37a0065278481042148cefc33a1dedfe36febb2ba4db40f
   languageName: node
   linkType: hard
 
-"@radix-ui/react-slot@npm:1.5.3":
-  version: 1.5.3
-  resolution: "@radix-ui/react-slot@npm:1.5.3"
-  dependencies:
-    "@radix-ui/react-compose-refs": "npm:1.1.7"
-    "@radix-ui/utils": "npm:0.0.5"
-  peerDependencies:
-    "@types/react": "*"
-    react: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-  checksum: 10/b10d779bd9f3a2e4e5c49f708d01164309b41f9fb7bef1557ca811dba1564810cd7f128a6f74aa93c0dad197027248d86ab50d0a9ddff49122ddc9870356481d
-  languageName: node
-  linkType: hard
-
-"@radix-ui/react-slot@npm:1.5.4, @radix-ui/react-slot@npm:^1.5.3":
+"@radix-ui/react-slot@npm:1.5.4, @radix-ui/react-slot@npm:^1.5.4":
   version: 1.5.4
   resolution: "@radix-ui/react-slot@npm:1.5.4"
   dependencies:
@@ -2314,27 +2279,6 @@ __metadata:
     "@types/react-dom":
       optional: true
   checksum: 10/e900d48de6d700d0af0565a308606eb6dee073284b1c0085da276a6bb36b13a48cc65398825267a03edf12fd7e617873c8cdae4e100a595a165715ac0c0a71c4
-  languageName: node
-  linkType: hard
-
-"@radix-ui/utils@npm:0.0.5":
-  version: 0.0.5
-  resolution: "@radix-ui/utils@npm:0.0.5"
-  peerDependencies:
-    "@types/react": "*"
-    "@types/react-dom": "*"
-    react: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
-    react-dom: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-    "@types/react-dom":
-      optional: true
-    react:
-      optional: true
-    react-dom:
-      optional: true
-  checksum: 10/bddd8b324e03bcbe101f28d05cc7333164939bb4681d64c36d06fc20ea42bb49cbcf2407c983926a2df824c509366ebcdf5ca8ead96ce418d0e10958eb907ddb
   languageName: node
   linkType: hard
 
@@ -3870,11 +3814,11 @@ __metadata:
     "@commitlint/cli": "npm:21.3.0"
     "@commitlint/config-conventional": "npm:21.3.0"
     "@discordjs/core": "npm:^2.7.0"
-    "@hookform/resolvers": "npm:^7.0.22"
-    "@radix-ui/react-label": "npm:^2.1.20"
-    "@radix-ui/react-select": "npm:^2.5.0"
-    "@radix-ui/react-separator": "npm:^1.2.3"
-    "@radix-ui/react-slot": "npm:^1.5.3"
+    "@hookform/resolvers": "npm:^7.0.26"
+    "@radix-ui/react-label": "npm:^2.1.21"
+    "@radix-ui/react-select": "npm:^2.5.1"
+    "@radix-ui/react-separator": "npm:^1.2.4"
+    "@radix-ui/react-slot": "npm:^1.5.4"
     "@t3-oss/env-nextjs": "npm:^0.13.11"
     "@tailwindcss/postcss": "npm:4.3.5"
     "@tailwindcss/typography": "npm:0.5.20"
@@ -3887,7 +3831,7 @@ __metadata:
     eslint: "npm:9.39.5"
     eslint-config-next: "npm:16.5.3"
     eslint-config-prettier: "npm:10.2.0"
-    lucide-react: "npm:^1.94.0"
+    lucide-react: "npm:^1.95.0"
     nanoid: "npm:^6.0.2"
     next: "npm:^16.5.3"
     next-themes: "npm:^0.4.6"
@@ -3896,7 +3840,7 @@ __metadata:
     pretty-quick: "npm:4.2.2"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
-    react-hook-form: "npm:^7.93.0"
+    react-hook-form: "npm:^7.94.0"
     react-markdown: "npm:^10.1.0"
     react-scan: "npm:0.5.7"
     semver: "npm:^7.8.6"
@@ -5840,16 +5784,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lucide-react@npm:^1.94.0":
-  version: 1.94.0
-  resolution: "lucide-react@npm:1.94.0"
+"lucide-react@npm:^1.95.0":
+  version: 1.96.0
+  resolution: "lucide-react@npm:1.96.0"
   peerDependencies:
     "@types/react": "*"
     react: ^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10/84febf4314d4c6e754a5960d5761e442c9bc5810b4e9950e45415e6f6dccf4453c560b28e8f1e41fb620f1c0fcea976432910b9048ec907be630801fd512ef49
+  checksum: 10/ea1830753e2ac35c06497be480e37f28d5317760f606303dfa9a4a0e3d87c4e600fb7229536b0fc048fc5675034864a95db5952281769f85403ced838b3d143f
   languageName: node
   linkType: hard
 
@@ -7164,16 +7108,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-hook-form@npm:^7.93.0":
-  version: 7.93.0
-  resolution: "react-hook-form@npm:7.93.0"
+"react-hook-form@npm:^7.94.0":
+  version: 7.94.0
+  resolution: "react-hook-form@npm:7.94.0"
   peerDependencies:
     "@types/react": "*"
     react: ^16.8.0 || ^17 || ^18 || ^19
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10/323bdebbda67e8c447632a71c3ed12c6213274d15548087bcc86830aa878e34290655f906f726a12bbd4b708c6d0afd90ec773883bd7a943ac1e99c582a26fe0
+  checksum: 10/c62045ccded404edadbf62962dfcefe74c88a5907de1db85e21ff515fda9c99c2d6dd6d162f21e8a83092ac9ead06be03f14e701e482bd29c2b900b24dd0366d
   languageName: node
   linkType: hard
 
