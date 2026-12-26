@@ -412,17 +412,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@discordjs/core@npm:^2.7.0":
-  version: 2.7.0
-  resolution: "@discordjs/core@npm:2.7.0"
+"@discordjs/core@npm:^2.8.0":
+  version: 2.8.0
+  resolution: "@discordjs/core@npm:2.8.0"
   dependencies:
     "@discordjs/rest": "npm:^2.6.3"
     "@discordjs/util": "npm:^1.2.0"
     "@discordjs/ws": "npm:^2.0.4"
     "@sapphire/snowflake": "npm:^3.5.5"
     "@vladfrangu/async_event_emitter": "npm:^2.4.6"
-    discord-api-types: "npm:^0.38.50"
-  checksum: 10/1e7bad8d1079077639c1908dc66c2a33beedb5291d251e3d41252bb11d7f7f1945e1adb789cb6813c847cf9e82662818c30910d67e005b113375bacde81959ae
+    discord-api-types: "npm:^0.38.64"
+  checksum: 10/081a2e40586743350a46cf61ae5de125d6b4a6532bfbcf15dbb3d467b34619efe612ad39e90fc522b94529b867a553ce553340f67e78f98f86ef83e9cb9286a9
   languageName: node
   linkType: hard
 
@@ -3813,7 +3813,7 @@ __metadata:
   dependencies:
     "@commitlint/cli": "npm:21.3.0"
     "@commitlint/config-conventional": "npm:21.3.0"
-    "@discordjs/core": "npm:^2.7.0"
+    "@discordjs/core": "npm:^2.8.0"
     "@hookform/resolvers": "npm:^7.0.26"
     "@radix-ui/react-label": "npm:^2.1.21"
     "@radix-ui/react-select": "npm:^2.5.1"
@@ -4019,10 +4019,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"discord-api-types@npm:^0.38.32, discord-api-types@npm:^0.38.33, discord-api-types@npm:^0.38.50":
-  version: 0.38.60
-  resolution: "discord-api-types@npm:0.38.60"
-  checksum: 10/0554dab9a587349588b46708dda068138918ec76ae19e4f0acb8864ed0c995ae9e6db623906d9505d71e6f2f73f4e5afb0fd15402fe66aafaf716d380f76f0e4
+"discord-api-types@npm:^0.38.32, discord-api-types@npm:^0.38.33, discord-api-types@npm:^0.38.50, discord-api-types@npm:^0.38.64":
+  version: 0.38.65
+  resolution: "discord-api-types@npm:0.38.65"
+  checksum: 10/6a747e0ccc73cf39f8b85796c67976e7f02f0f5b9c6d22ce4661f733d133a2d1cc444c4cb5c6b839bd56cd5a1aa0ec656d2ffd87164e863c0d545098151d639f
   languageName: node
   linkType: hard
 
